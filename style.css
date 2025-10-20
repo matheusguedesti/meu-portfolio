@@ -1,0 +1,163 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+    background-color: #cccccc;
+    color: #333;
+}
+
+/* Menu fixo no topo */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #247ccf; /* Cor fixa */
+    color: white;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: center; /* centraliza a lista de links */
+    align-items: center;
+    padding: 15px 20px;
+    gap: 20px;
+    position: relative; /* necessário para posicionar botão de tema */
+}
+
+/* Lista de links centralizada */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu a {
+    color: rgb(223, 223, 223); /* cor fixa */
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* Botão de tema no canto direito */
+#btn-tema {
+    position: absolute;
+    right: 20px;
+    background-color: #247ccf; /* mesma cor do menu */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#btn-tema:hover {
+    background-color: #1b5fa7;
+}
+
+/* Seções gerais */
+section {
+    padding: 120px 20px 60px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Largura limitada e centralização das seções */
+#sobre, #formacao, #portfolio, #contato {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: justify;
+    padding: 20px;
+}
+
+#sobre h1, #formacao h1, #portfolio h1, #contato h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    width: 100%;
+    align-items: center; /* centraliza os elementos, inclusive o botão */
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Campo mensagem maior e não redimensionável */
+textarea {
+    height: 100px;
+    resize: none; /* impede redimensionamento */
+}
+
+/* Botão de envio centralizado */
+button[type="submit"] {
+    background-color: #247ccf;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%; /* largura menor que o formulário para ficar bonito */
+    text-align: center; /* centraliza o texto */
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #1b5fa7;
+}
+
+/* Tema claro e escuro */
+.tema-claro {
+    background-color: #cccccc; /* fundo da página */
+    color: #333;
+}
+
+.tema-escuro {
+    background-color: #1c1c1c; /* fundo da página */
+    color: #f5f5f5;
+}
+
+/* Menu não muda de cor */
+.tema-escuro header {
+    background-color: #247ccf; /* fixa a cor do menu */
+}
+
+.tema-escuro .menu a {
+    color: rgb(223, 223, 223); /* fixa a cor dos links */
+}
+
+.tema-escuro #btn-tema {
+    color: white;
+}
+
